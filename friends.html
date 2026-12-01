@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Page Title -->
+  <title>DashBoard - Friends</title>
+  <!-- Fav Icon -->
+  <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
+  <!-- Try To Make My Own Framework -->
+  <link rel="stylesheet" href="css/my-framework.css">
+  <!-- Main Css File -->
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Font Awesome Library -->
+  <link rel="stylesheet" href="fontawesome/css/all.min.css">
+</head>
+
+<body>
+  <!-- Start Page -->
+  <div class="page d-flex">
+    <!-- Start Sidebar -->
+    <div class="sidebar bg-white p-20 p-relative">
+      <h3 class="c-txt mt-0 p-relative">Elmans</h3>
+      <ul>
+        <li>
+          <a class="d-flex align-center fs-14 c-black rad-6 p-10 mb-5 t-300ms" href="index.html">
+            <i class="far fa-chart-bar fa-fw"></i>
+            <span class="fs-14 ml-10">Dashboard</span>
+          </a>
+        </li>
+        <li>
+          <a class="d-flex align-center fs-14 c-black rad-6 p-10 mb-5 t-300ms" href="settings.html">
+            <i class="far fa-gear fa-fw"></i>
+            <span class="fs-14 ml-10">Settings</span>
+          </a>
+        </li>
+        <li>
+          <a class="d-flex align-center fs-14 c-black rad-6 p-10 mb-5 t-300ms" href="profile.html">
+            <i class="far fa-user fa-fw"></i>
+            <span class="fs-14 ml-10">Profile</span>
+          </a>
+        </li>
+        <li>
+          <a class="d-flex align-center fs-14 c-black rad-6 p-10 mb-5 t-300ms" href="projects.html">
+            <i class="far fa-project-diagram fa-fw"></i>
+            <span class="fs-14 ml-10">Projects</span>
+          </a>
+        </li>
+        <li>
+          <a class="d-flex align-center fs-14 c-black rad-6 p-10 mb-5 t-300ms" href="courses.html">
+            <i class="far fa-graduation-cap fa-fw"></i>
+            <span class="fs-14 ml-10">Courses</span>
+          </a>
+        </li>
+        <li>
+          <a class="active d-flex align-center fs-14 c-black rad-6 p-10 mb-5 t-300ms" href="friends.html">
+            <i class="far fa-users fa-fw"></i>
+            <span class="fs-14 ml-10">Friends</span>
+          </a>
+        </li>
+        <li>
+          <a class="d-flex align-center fs-14 c-black rad-6 p-10 mb-5 t-300ms" href="files.html">
+            <i class="far fa-files fa-fw"></i>
+            <span class="fs-14 ml-10">Files</span>
+          </a>
+        </li>
+        <li>
+          <a class="d-flex align-center fs-14 c-black rad-6 p-10 mb-5 t-300ms" href="plans.html">
+            <i class="far fa-credit-card fa-fw"></i>
+            <span class="fs-14 ml-10">Plans</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+    <!-- End Sidebar -->
+    <!-- Start Content -->
+    <div class="content fx-1 ov-hidden">
+      <!-- Start Head -->
+      <div class="head bg-white p-15 between-flex">
+        <div class="search-box p-relative">
+          <input type="search" class="ml-5 p-10 border-gray-1 rad-10 t-500ms" placeholder="Type A Keyword">
+        </div>
+        <div class="icons d-flex align-center center gap-15">
+          <span class="notification p-relative">
+            <a href="#"><i class="far fa-bell fa-lg fill-bell"></i></a>
+          </span>
+          <a href="profile.html">
+            <img src="images/avatar.png" alt="User Image">
+          </a>
+        </div>
+      </div>
+      <!-- End Head -->
+      <h1 class="main-heading">Friends</h1>
+      <!-- Start Wrapper -->
+      <div class="wrapper friends d-grid gap-20 m-20">
+        <!-- Start Friend Widget -->
+        <div class="friend-widget p-relative bg-white rad-10 p-20">
+          <div class="icons p-absolute d-flex align-center gap-10">
+            <a href="#"><i class="fa-solid fa-phone"></i></a>
+            <a href="#"><i class="fa-solid fa-envelope"></i></a>
+          </div>
+          <img class="friend-img" src="images/friend-01.jpg" alt="Friend Image">
+          <div class="friend-name fw-bold fs-16 mb-5 c-txt">Ali Mansour</div>
+          <div class="friend-job fw-500 fs-13 c-gray mb-15 c-txt">JavaScript Developer</div>
+          <div class="friend-stats p-relative">
+            <div class="vip p-absolute fw-bold c-orange">VIP</div>
+            <div class="stat mb-10">
+              <i class="fa-regular fa-face-smile fs-14 mr-5"></i>
+              <span class="fs-14 fw-500"> 99 Friend</span>
+            </div>
+            <div class="stat mb-10">
+              <i class="fa-regular fa-code-commit fs-14 mr-5"></i>
+              <span class="fs-14 fw-500"> 15 Projects</span>
+            </div>
+            <div class="stat">
+              <i class="fa-regular fa-newspaper fs-14 mr-5"></i>
+              <span class="fs-14 fw-500"> 25 Articles</span>
+            </div>
+          </div>
+          <div class="friend-control between-flex pt-15">
+            <span class="fw-500 c-gray fs-13">Joined 14/07/2026</span>
+            <div class="btns d-flex align-center gap-5">
+              <a href="#" class="btn bg-blue">Profile</a>
+              <a href="#" class="btn bg-red">Remove</a>
+            </div>
+          </div>
+        </div>
+        <!-- End Friend Widget -->
+        <!-- Start Friend Widget -->
+        <div class="friend-widget p-relative bg-white rad-10 p-20">
+          <div class="icons p-absolute d-flex align-center gap-10">
+            <a href="#"><i class="fa-solid fa-phone"></i></a>
+            <a href="#"><i class="fa-solid fa-envelope"></i></a>
+          </div>
+          <img class="friend-img" src="images/friend-02.jpg" alt="Friend Image">
+          <div class="friend-name fw-bold fs-16 mb-5 c-txt">Anas Mansour</div>
+          <div class="friend-job fw-500 fs-13 c-gray mb-15 c-txt">Cloud Developer</div>
+          <div class="friend-stats p-relative">
+            <!-- <div class="vip p-absolute fw-bold c-orange">VIP</div> -->
+            <div class="stat mb-10">
+              <i class="fa-regular fa-face-smile fs-14 mr-5"></i>
+              <span class="fs-14 fw-500"> 30 Friend</span>
+            </div>
+            <div class="stat mb-10">
+              <i class="fa-regular fa-code-commit fs-14 mr-5"></i>
+              <span class="fs-14 fw-500"> 11 Projects</span>
+            </div>
+            <div class="stat">
+              <i class="fa-regular fa-newspaper fs-14 mr-5"></i>
+              <span class="fs-14 fw-500"> 12 Articles</span>
+            </div>
+          </div>
+          <div class="friend-control between-flex pt-15">
+            <span class="fw-500 c-gray fs-13">Joined 02/08/2026</span>
+            <div class="btns d-flex align-center gap-5">
+              <a href="#" class="btn bg-blue">Profile</a>
+              <a href="#" class="btn bg-red">Remove</a>
+            </div>
+          </div>
+        </div>
+        <!-- End Friend Widget -->
+        <!-- Start Friend Widget -->
+        <div class="friend-widget p-relative bg-white rad-10 p-20">
+          <div class="icons p-absolute d-flex align-center gap-10">
+            <a href="#"><i class="fa-solid fa-phone"></i></a>
+            <a href="#"><i class="fa-solid fa-envelope"></i></a>
+          </div>
+          <img class="friend-img" src="images/friend-03.jpg" alt="Friend Image">
+          <div class="friend-name fw-bold fs-16 mb-5 c-txt">Walid Mansour</div>
+          <div class="friend-job fw-500 fs-13 c-gray mb-15 c-txt">Mobile Developer</div>
+          <div class="friend-stats p-relative">
+            <!-- <div class="vip p-absolute fw-bold c-orange">VIP</div> -->
+            <div class="stat mb-10">
+              <i class="fa-regular fa-face-smile fs-14 mr-5"></i>
+              <span class="fs-14 fw-500"> 80 Friend</span>
+            </div>
+            <div class="stat mb-10">
+              <i class="fa-regular fa-code-commit fs-14 mr-5"></i>
+              <span class="fs-14 fw-500"> 20 Projects</span>
+            </div>
+            <div class="stat">
+              <i class="fa-regular fa-newspaper fs-14 mr-5"></i>
+              <span class="fs-14 fw-500"> 18 Articles</span>
+            </div>
+          </div>
+          <div class="friend-control between-flex pt-15">
+            <span class="fw-500 c-gray fs-13">Joined 02/06/2026</span>
+            <div class="btns d-flex align-center gap-5">
+              <a href="#" class="btn bg-blue">Profile</a>
+              <a href="#" class="btn bg-red">Remove</a>
+            </div>
+          </div>
+        </div>
+        <!-- End Friend Widget -->
+        <!-- Start Friend Widget -->
+        <div class="friend-widget p-relative bg-white rad-10 p-20">
+          <div class="icons p-absolute d-flex align-center gap-10">
+            <a href="#"><i class="fa-solid fa-phone"></i></a>
+            <a href="#"><i class="fa-solid fa-envelope"></i></a>
+          </div>
+          <img class="friend-img" src="images/friend-04.jpg" alt="Friend Image">
+          <div class="friend-name fw-bold fs-16 mb-5 c-txt">Abed Mansour</div>
+          <div class="friend-job fw-500 fs-13 c-gray mb-15 c-txt">Back-End Developer</div>
+          <div class="friend-stats p-relative">
+            <!-- <div class="vip p-absolute fw-bold c-orange">VIP</div> -->
+            <div class="stat mb-10">
+              <i class="fa-regular fa-face-smile fs-14 mr-5"></i>
+              <span class="fs-14 fw-500"> 70 Friend</span>
+            </div>
+            <div class="stat mb-10">
+              <i class="fa-regular fa-code-commit fs-14 mr-5"></i>
+              <span class="fs-14 fw-500"> 30 Projects</span>
+            </div>
+            <div class="stat">
+              <i class="fa-regular fa-newspaper fs-14 mr-5"></i>
+              <span class="fs-14 fw-500"> 18 Articles</span>
+            </div>
+          </div>
+          <div class="friend-control between-flex pt-15">
+            <span class="fw-500 c-gray fs-13">Joined 28/06/2026</span>
+            <div class="btns d-flex align-center gap-5">
+              <a href="#" class="btn bg-blue">Profile</a>
+              <a href="#" class="btn bg-red">Remove</a>
+            </div>
+          </div>
+        </div>
+        <!-- End Friend Widget -->
+        <!-- Start Friend Widget -->
+        <div class="friend-widget p-relative bg-white rad-10 p-20">
+          <div class="icons p-absolute d-flex align-center gap-10">
+            <a href="#"><i class="fa-solid fa-phone"></i></a>
+            <a href="#"><i class="fa-solid fa-envelope"></i></a>
+          </div>
+          <img class="friend-img" src="images/friend-05.jpg" alt="Friend Image">
+          <div class="friend-name fw-bold fs-16 mb-5 c-txt">Mostafa Mansour</div>
+          <div class="friend-job fw-500 fs-13 c-gray mb-15 c-txt">Algorithm Developer</div>
+          <div class="friend-stats p-relative">
+            <!-- <div class="vip p-absolute fw-bold c-orange">VIP</div> -->
+            <div class="stat mb-10">
+              <i class="fa-regular fa-face-smile fs-14 mr-5"></i>
+              <span class="fs-14 fw-500"> 80 Friend</span>
+            </div>
+            <div class="stat mb-10">
+              <i class="fa-regular fa-code-commit fs-14 mr-5"></i>
+              <span class="fs-14 fw-500"> 30 Projects</span>
+            </div>
+            <div class="stat">
+              <i class="fa-regular fa-newspaper fs-14 mr-5"></i>
+              <span class="fs-14 fw-500"> 18 Articles</span>
+            </div>
+          </div>
+          <div class="friend-control between-flex pt-15">
+            <span class="fw-500 c-gray fs-13">Joined 03/02/2026</span>
+            <div class="btns d-flex align-center gap-5">
+              <a href="#" class="btn bg-blue">Profile</a>
+              <a href="#" class="btn bg-red">Remove</a>
+            </div>
+          </div>
+        </div>
+        <!-- End Friend Widget -->
+        <!-- Start Friend Widget -->
+        <div class="friend-widget p-relative bg-white rad-10 p-20">
+          <div class="icons p-absolute d-flex align-center gap-10">
+            <a href="#"><i class="fa-solid fa-phone"></i></a>
+            <a href="#"><i class="fa-solid fa-envelope"></i></a>
+          </div>
+          <img class="friend-img" src="images/friend-05.jpg" alt="Friend Image">
+          <div class="friend-name fw-bold fs-16 mb-5 c-txt">Youssef Mansour</div>
+          <div class="friend-job fw-500 fs-13 c-gray mb-15 c-txt">Front-End Developer</div>
+          <div class="friend-stats p-relative">
+            <!-- <div class="vip p-absolute fw-bold c-orange">VIP</div> -->
+            <div class="stat mb-10">
+              <i class="fa-regular fa-face-smile fs-14 mr-5"></i>
+              <span class="fs-14 fw-500"> 80 Friend</span>
+            </div>
+            <div class="stat mb-10">
+              <i class="fa-regular fa-code-commit fs-14 mr-5"></i>
+              <span class="fs-14 fw-500"> 30 Projects</span>
+            </div>
+            <div class="stat">
+              <i class="fa-regular fa-newspaper fs-14 mr-5"></i>
+              <span class="fs-14 fw-500"> 18 Articles</span>
+            </div>
+          </div>
+          <div class="friend-control between-flex pt-15">
+            <span class="fw-500 c-gray fs-13">Joined 28/08/2026</span>
+            <div class="btns d-flex align-center gap-5">
+              <a href="#" class="btn bg-blue">Profile</a>
+              <a href="#" class="btn bg-red">Remove</a>
+            </div>
+          </div>
+        </div>
+        <!-- End Friend Widget -->
+        <!-- Start Friend Widget -->
+        <div class="friend-widget p-relative bg-white rad-10 p-20">
+          <div class="icons p-absolute d-flex align-center gap-10">
+            <a href="#"><i class="fa-solid fa-phone"></i></a>
+            <a href="#"><i class="fa-solid fa-envelope"></i></a>
+          </div>
+          <img class="friend-img" src="images/friend-04.jpg" alt="Friend Image">
+          <div class="friend-name fw-bold fs-16 mb-5 c-txt">Omar Elmansy</div>
+          <div class="friend-job fw-500 fs-13 c-gray mb-15 c-txt">Content Creator</div>
+          <div class="friend-stats p-relative">
+            <!-- <div class="vip p-absolute fw-bold c-orange">VIP</div> -->
+            <div class="stat mb-10">
+              <i class="fa-regular fa-face-smile fs-14 mr-5"></i>
+              <span class="fs-14 fw-500"> 70 Friend</span>
+            </div>
+            <div class="stat mb-10">
+              <i class="fa-regular fa-code-commit fs-14 mr-5"></i>
+              <span class="fs-14 fw-500"> 30 Projects</span>
+            </div>
+            <div class="stat">
+              <i class="fa-regular fa-newspaper fs-14 mr-5"></i>
+              <span class="fs-14 fw-500"> 18 Articles</span>
+            </div>
+          </div>
+          <div class="friend-control between-flex pt-15">
+            <span class="fw-500 c-gray fs-13">Joined 03/01/2026</span>
+            <div class="btns d-flex align-center gap-5">
+              <a href="#" class="btn bg-blue">Profile</a>
+              <a href="#" class="btn bg-red">Remove</a>
+            </div>
+          </div>
+        </div>
+        <!-- End Friend Widget -->
+        <!-- Start Friend Widget -->
+        <div class="friend-widget p-relative bg-white rad-10 p-20">
+          <div class="icons p-absolute d-flex align-center gap-10">
+            <a href="#"><i class="fa-solid fa-phone"></i></a>
+            <a href="#"><i class="fa-solid fa-envelope"></i></a>
+          </div>
+          <img class="friend-img" src="images/friend-03.jpg" alt="Friend Image">
+          <div class="friend-name fw-bold fs-16 mb-5 c-txt">Mohamed Elsayad</div>
+          <div class="friend-job fw-500 fs-13 c-gray mb-15 c-txt">Python Developer</div>
+          <div class="friend-stats p-relative">
+            <div class="vip p-absolute fw-bold c-orange">VIP</div>
+            <div class="stat mb-10">
+              <i class="fa-regular fa-face-smile fs-14 mr-5"></i>
+              <span class="fs-14 fw-500"> 80 Friend</span>
+            </div>
+            <div class="stat mb-10">
+              <i class="fa-regular fa-code-commit fs-14 mr-5"></i>
+              <span class="fs-14 fw-500"> 20 Projects</span>
+            </div>
+            <div class="stat">
+              <i class="fa-regular fa-newspaper fs-14 mr-5"></i>
+              <span class="fs-14 fw-500"> 18 Articles</span>
+            </div>
+          </div>
+          <div class="friend-control between-flex pt-15">
+            <span class="fw-500 c-gray fs-13">Joined 02/10/2026</span>
+            <div class="btns d-flex align-center gap-5">
+              <a href="#" class="btn bg-blue">Profile</a>
+              <a href="#" class="btn bg-red">Remove</a>
+            </div>
+          </div>
+        </div>
+        <!-- End Friend Widget -->
+        <!-- Start Friend Widget -->
+        <div class="friend-widget p-relative bg-white rad-10 p-20">
+          <div class="icons p-absolute d-flex align-center gap-10">
+            <a href="#"><i class="fa-solid fa-phone"></i></a>
+            <a href="#"><i class="fa-solid fa-envelope"></i></a>
+          </div>
+          <img class="friend-img" src="images/friend-02.jpg" alt="Friend Image">
+          <div class="friend-name fw-bold fs-16 mb-5 c-txt">Mohamed Elghozlany</div>
+          <div class="friend-job fw-500 fs-13 c-gray mb-15 c-txt">AI Developer</div>
+          <div class="friend-stats p-relative">
+            <div class="vip p-absolute fw-bold c-orange">VIP</div>
+            <div class="stat mb-10">
+              <i class="fa-regular fa-face-smile fs-14 mr-5"></i>
+              <span class="fs-14 fw-500"> 30 Friend</span>
+            </div>
+            <div class="stat mb-10">
+              <i class="fa-regular fa-code-commit fs-14 mr-5"></i>
+              <span class="fs-14 fw-500"> 11 Projects</span>
+            </div>
+            <div class="stat">
+              <i class="fa-regular fa-newspaper fs-14 mr-5"></i>
+              <span class="fs-14 fw-500"> 12 Articles</span>
+            </div>
+          </div>
+          <div class="friend-control between-flex pt-15">
+            <span class="fw-500 c-gray fs-13">Joined 02/05/2026</span>
+            <div class="btns d-flex align-center gap-5">
+              <a href="#" class="btn bg-blue">Profile</a>
+              <a href="#" class="btn bg-red">Remove</a>
+            </div>
+          </div>
+        </div>
+        <!-- End Friend Widget -->
+        <!-- Start Friend Widget -->
+        <div class="friend-widget p-relative bg-white rad-10 p-20">
+          <div class="icons p-absolute d-flex align-center gap-10">
+            <a href="#"><i class="fa-solid fa-phone"></i></a>
+            <a href="#"><i class="fa-solid fa-envelope"></i></a>
+          </div>
+          <img class="friend-img" src="images/friend-01.jpg" alt="Friend Image">
+          <div class="friend-name fw-bold fs-16 mb-5 c-txt">Aseel Mansour</div>
+          <div class="friend-job fw-500 fs-13 c-gray mb-15 c-txt">Designer</div>
+          <div class="friend-stats p-relative">
+            <!-- <div class="vip p-absolute fw-bold c-orange">VIP</div> -->
+            <div class="stat mb-10">
+              <i class="fa-regular fa-face-smile fs-14 mr-5"></i>
+              <span class="fs-14 fw-500"> 99 Friend</span>
+            </div>
+            <div class="stat mb-10">
+              <i class="fa-regular fa-code-commit fs-14 mr-5"></i>
+              <span class="fs-14 fw-500"> 15 Projects</span>
+            </div>
+            <div class="stat">
+              <i class="fa-regular fa-newspaper fs-14 mr-5"></i>
+              <span class="fs-14 fw-500"> 25 Articles</span>
+            </div>
+          </div>
+          <div class="friend-control between-flex pt-15">
+            <span class="fw-500 c-gray fs-13">Joined 28/02/2026</span>
+            <div class="btns d-flex align-center gap-5">
+              <a href="#" class="btn bg-blue">Profile</a>
+              <a href="#" class="btn bg-red">Remove</a>
+            </div>
+          </div>
+        </div>
+        <!-- End Friend Widget -->
+      </div>
+      <!-- End Wrapper -->
+    </div>
+    <!-- End Content -->
+  </div>
+  <!-- End Page -->
+</body>
+</html>

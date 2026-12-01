@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Page Title -->
+  <title>DashBoard - Profile</title>
+  <!-- Fav Icon -->
+  <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
+  <!-- Try To Make My Own Framework -->
+  <link rel="stylesheet" href="css/my-framework.css">
+  <!-- Main Css File -->
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Font Awesome Library -->
+  <link rel="stylesheet" href="fontawesome/css/all.min.css">
+</head>
+
+<body>
+  <!-- Start Page -->
+  <div class="page d-flex">
+    <!-- Start Sidebar -->
+    <div class="sidebar bg-white p-20 p-relative">
+      <h3 class="c-txt mt-0 p-relative">Elmans</h3>
+      <ul>
+        <li>
+          <a class="d-flex align-center fs-14 c-black rad-6 p-10 mb-5 t-300ms" href="index.html">
+            <i class="far fa-chart-bar fa-fw"></i>
+            <span class="fs-14 ml-10">Dashboard</span>
+          </a>
+        </li>
+        <li>
+          <a class="d-flex align-center fs-14 c-black rad-6 p-10 mb-5 t-300ms" href="settings.html">
+            <i class="far fa-gear fa-fw"></i>
+            <span class="fs-14 ml-10">Settings</span>
+          </a>
+        </li>
+        <li>
+          <a class="active d-flex align-center fs-14 c-black rad-6 p-10 mb-5 t-300ms" href="profile.html">
+            <i class="far fa-user fa-fw"></i>
+            <span class="fs-14 ml-10">Profile</span>
+          </a>
+        </li>
+        <li>
+          <a class="d-flex align-center fs-14 c-black rad-6 p-10 mb-5 t-300ms" href="projects.html">
+            <i class="far fa-project-diagram fa-fw"></i>
+            <span class="fs-14 ml-10">Projects</span>
+          </a>
+        </li>
+        <li>
+          <a class="d-flex align-center fs-14 c-black rad-6 p-10 mb-5 t-300ms" href="courses.html">
+            <i class="far fa-graduation-cap fa-fw"></i>
+            <span class="fs-14 ml-10">Courses</span>
+          </a>
+        </li>
+        <li>
+          <a class="d-flex align-center fs-14 c-black rad-6 p-10 mb-5 t-300ms" href="friends.html">
+            <i class="far fa-users fa-fw"></i>
+            <span class="fs-14 ml-10">Friends</span>
+          </a>
+        </li>
+        <li>
+          <a class="d-flex align-center fs-14 c-black rad-6 p-10 mb-5 t-300ms" href="files.html">
+            <i class="far fa-files fa-fw"></i>
+            <span class="fs-14 ml-10">Files</span>
+          </a>
+        </li>
+        <li>
+          <a class="d-flex align-center fs-14 c-black rad-6 p-10 mb-5 t-300ms" href="plans.html">
+            <i class="far fa-credit-card fa-fw"></i>
+            <span class="fs-14 ml-10">Plans</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+    <!-- End Sidebar -->
+    <!-- Start Content -->
+    <div class="content fx-1 ov-hidden">
+      <!-- Start Head -->
+      <div class="head bg-white p-15 between-flex">
+        <div class="search-box p-relative">
+          <input type="search" class="ml-5 p-10 border-gray-1 rad-10 t-500ms" placeholder="Type A Keyword">
+        </div>
+        <div class="icons d-flex align-center center gap-15">
+          <span class="notification p-relative">
+            <a href="#"><i class="far fa-bell fa-lg fill-bell"></i></a>
+          </span>
+          <a href="profile.html">
+            <img src="images/avatar.png" alt="User Image">
+          </a>
+        </div>
+      </div>
+      <!-- End Head -->
+      <h1 class="main-heading">Profile</h1>
+      <!-- Start Wrapper -->
+      <div class="wrapper d-flex gap-20 m-20">
+        <!-- Start User-Profile Widget -->
+        <div class="user-profile bg-white rad-10 pr-20 pl-20 f-width d-flex align-center">
+          <div class="avatar-box p-20 center-flex fx-dir-col">
+            <img class="rad-half mb-10" src="images/avatar.png" alt="User Image">
+            <h3 class="user-name ">Mohamed Mansour</h3>
+            <p class="c-gray mt-10 mb-15 fw-500">Level 20</p>
+            <d class="level rad-6 bg-eee">
+              <span class="bg-blue rad-6" style="width: 70%;"></span>
+            </d>
+            <div class="rating fs-13 d-flex gap-5 mt-10 mb-10">
+                <i class="fa-solid fa-star c-orange"></i>
+                <i class="fa-solid fa-star c-orange"></i>
+                <i class="fa-solid fa-star c-orange"></i>
+                <i class="fa-solid fa-star c-orange"></i>
+                <i class="fa-solid fa-star c-orange"></i>
+            </div>
+            <p class="c-gray fs-13 fw-500">550 Rating</p>
+          </div>
+          <div class="info-boxes fx-1 d-flex fx-dir-col">
+            <div class="box p-20 d-flex fx-wrap">
+              <h4 class="f-width fs-15 fw-normal c-gray mb-10">General Information</h4>
+              <div class="d-grid gap-10">
+                <div class="fs-14">
+                  <span class="c-gray">Full Name:</span>&nbsp;<span>Mohamed Mansour</span>
+                </div>
+                <div class="fs-14">
+                  <span class="c-gray">Gender:</span>&nbsp;<span>Male</span>
+                </div>
+                <div class="fs-14">
+                  <span class="c-gray">Country:</span>&nbsp;<span>Egypt</span>
+                </div>
+                <label class="d-flex align-center">
+                  <input class="toggle-check" type="checkbox" checked>
+                  <div class="toggle-switch"></div>
+                </label>
+              </div>
+            </div>
+            <div class="box p-20 d-flex fx-wrap">
+              <h4 class="f-width fs-15 fw-normal c-gray mb-10">Personal Information</h4>
+              <div class="d-grid gap-10">
+                <div class="fs-14">
+                  <span class="c-gray">Email:</span>&nbsp;<span>mo@nn.so</span>
+                </div>
+                <div class="fs-14">
+                  <span class="c-gray">Phone:</span>&nbsp;<span>01277509883</span>
+                </div>
+                <div class="fs-14">
+                  <span class="c-gray">Date Of Birth:</span>&nbsp;<span>28/02/2004</span>
+                </div>
+                <label class="d-flex align-center">
+                  <input class="toggle-check" type="checkbox">
+                  <div class="toggle-switch"></div>
+                </label>
+              </div>
+            </div>
+            <div class="box p-20 d-flex fx-wrap">
+              <h4 class="f-width fs-15 fw-normal c-gray mb-10">Job Information</h4>
+              <div class="d-grid gap-10">
+                <div class="fs-14">
+                  <span class="c-gray">Title:</span>&nbsp;<span>Full Stack Developer</span>
+                </div>
+                <div class="fs-14">
+                  <span class="c-gray">Programming Language:</span>&nbsp;<span>Python</span>
+                </div>
+                <div class="fs-14">
+                  <span class="c-gray">Years Of Experience:</span>&nbsp;<span>15+</span>
+                </div>
+                <label class="d-flex align-center">
+                  <input class="toggle-check" type="checkbox" checked>
+                  <div class="toggle-switch"></div>
+                </label>
+              </div>
+            </div>
+            <div class="box p-20 d-flex fx-wrap">
+              <h4 class="f-width fs-15 fw-normal c-gray mb-10">Billing Information</h4>
+              <div class="d-grid gap-10">
+                <div class="fs-14">
+                  <span class="c-gray">Payment Method:</span>&nbsp;<span>PayPal</span>
+                </div>
+                <div class="fs-14">
+                  <span class="c-gray">Email:</span>&nbsp;<span>email@website.com</span>
+                </div>
+                <div class="fs-14">
+                  <span class="c-gray">Subscription:</span>&nbsp;<span>Monthly</span>
+                </div>
+                <label class="d-flex align-center">
+                  <input class="toggle-check" type="checkbox">
+                  <div class="toggle-switch"></div>
+                </label>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- End User-Profile Widget -->
+      </div>
+      <!-- End Wrapper -->
+      <div class="user-skills-acts d-flex m-20 gap-20">
+        <!-- Start My-Skills Widget -->
+        <div class="my-skills bg-white rad-10 p-20">
+          <h2 class="mb-10">My Skills</h2>
+          <p class="c-gray mb-25">Complete Skills List</p>
+          <div class="skills-boxes">
+            <div class="box d-flex gap-10 mt-15 pb-15">
+              <div class="btn bg-eee">HTML</div>
+              <div class="btn bg-eee">Pugjs</div>
+              <div class="btn bg-eee">HAML</div>
+            </div>
+            <div class="box d-flex gap-10 mt-15 pb-15">
+              <div class="btn bg-eee">CSS</div>
+              <div class="btn bg-eee">SASS</div>
+              <div class="btn bg-eee">Stylus</div>
+            </div>
+            <div class="box d-flex gap-10 mt-15 pb-15">
+              <div class="btn bg-eee">JavaScript</div>
+              <div class="btn bg-eee">TypeScript</div>
+            </div>
+            <div class="box d-flex gap-10 mt-15 pb-15">
+              <div class="btn bg-eee">Vuejs</div>
+              <div class="btn bg-eee">Reactjs</div>
+            </div>
+            <div class="box d-flex gap-10 mt-15 pb-15">
+              <div class="btn bg-eee">Jest</div>
+              <div class="btn bg-eee">Jasmine</div>
+            </div>
+            <div class="box d-flex gap-10 mt-15 pb-15">
+              <div class="btn bg-eee">PHP</div>
+              <div class="btn bg-eee">Laravel</div>
+            </div>
+            <div class="box d-flex gap-10 mt-15">
+              <div class="btn bg-eee">Python</div>
+              <div class="btn bg-eee">Django</div>
+            </div>
+          </div>
+        </div>
+        <!-- End My-Skills Widget -->
+        <!-- Start Latest-Activities Widget -->
+        <div class="last-act fx-1 bg-white rad-10 p-20">
+          <h2 class="mb-10">Latest Activities</h2>
+          <p class="c-gray mb-25">Latest Activities Done By The User</p>
+          <div class="act d-flex align-center gap-10 pb-20 mb-20">
+            <img src="images/activity-01.png" alt="Activity Image" class="rad-half">
+            <div class="info fx-1">
+              <div class="mb-10 fw-500 fs-20">Store</div>
+              <p class="c-gray">Bought The Mastering Python Course</p>
+            </div>
+            <div class="act-time r-txt">
+              <div class="mb-10 fs-18">18:10</div>
+              <p class="c-gray">Yesterday</p>
+            </div>
+          </div>
+          <div class="act d-flex align-center gap-10 pb-20 mb-20">
+            <img src="images/activity-02.png" alt="Activity Image" class="rad-half">
+            <div class="info fx-1">
+              <div class="mb-10 fw-500 fs-20">Academy</div>
+              <p class="c-gray">Got The PHP Certificate</p>
+            </div>
+            <div class="act-time r-txt">
+              <div class="mb-10 fs-18">16:05</div>
+              <p class="c-gray">Yesterday</p>
+            </div>
+          </div>
+          <div class="act d-flex align-center gap-10 pb-20 mb-20">
+            <img src="images/activity-03.png" alt="Activity Image" class="rad-half">
+            <div class="info fx-1">
+              <div class="mb-10 fw-500 fs-20">Badges</div>
+              <p class="c-gray">Unlocked The 10 Skills Badge</p>
+            </div>
+            <div class="act-time r-txt">
+              <div class="mb-10 fs-18">18:05</div>
+              <p class="c-gray">Yesterday</p>
+            </div>
+          </div>
+          <div class="act d-flex align-center gap-10">
+            <img src="images/activity-01.png" alt="Activity Image" class="rad-half">
+            <div class="info fx-1">
+              <div class="mb-10 fw-500 fs-20">Store</div>
+              <p class="c-gray">Bought The Typescript Course</p>
+            </div>
+            <div class="act-time r-txt">
+              <div class="mb-10 fs-18">12:05</div>
+              <p class="c-gray">Yesterday</p>
+            </div>
+          </div>
+        </div>
+        <!-- End Latest-Activities Widget -->
+      </div>
+    </div>
+    <!-- End Content -->
+  </div>
+  <!-- End Page -->
+</body>
+</html>
